@@ -47,6 +47,10 @@ main {padding-top:28px;min-height:74vh}
 .hero p {font-size:clamp(16px,1.34vw,19px);line-height:1.8;color:#344d6c}
 .hero .actions {margin-top:22px;gap:25px}
 .resume {margin-top:10px}
+.scan {display:grid;justify-items:center;gap:12px;text-align:center}
+.scan img {display:block;max-width:100%;height:auto}
+.scan a {max-width:100%;overflow-wrap:anywhere}
+@media(max-width:960px) {#mobile {display:none}}
 .actions {gap:14px;flex-wrap:wrap}
 .btn,.quiet,.plain,.symbol,.pill,.dur,.choose,.completion {display:inline-flex;justify-content:center;gap:7px}
 .btn,.quiet,.plain,.symbol {transition:background-color .16s,color .16s;font-size:15px;font-weight:600}

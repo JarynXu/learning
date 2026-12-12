@@ -4,6 +4,10 @@
 
 一套给 HTTP 开发者的中文互动课程。第一课从小安拨给小博的一通电话开始，结业时你要给地铁检修一组设计一套能滚动升级的组呼服务。
 
+<a href="https://jarynxu.github.io/learning/"><img src="./mobile.png" alt="用手机扫码打开信令实验室" width="164"></a>
+
+用手机扫码，或直接打开 [jarynxu.github.io/learning](https://jarynxu.github.io/learning/)。
+
 手机浏览器直接打开课程即可。首页按需加载视频，24 节中文合成配音视频合计约 95 分钟，附 192 步交互推演、72 道带解析的练习和 4 个模拟实验。
 
 | 学习路径 | 课数 | 建议先试一次 |

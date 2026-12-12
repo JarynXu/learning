@@ -100,6 +100,7 @@ function home(group){
         <p>从第一通电话开始，学会设计分布式 SIP 集群，<br class="wide">再动手搭一套 MCX Release 19 业务流程。</p>
         <div class="actions"><a class="btn" href="#lesson/${current.id}">${icon('play',17)} ${progress===lessons.length?'重温课程':latest?'继续学习':'开始第一课'}</a>
           <button class="plain" id="guide">怎么学 ${icon('next',17)}</button>
+          <button class="plain" id="mobile">${icon('phone',17)} 手机扫码</button>
         </div>
         ${latest?`<small class="resume">${bookMark(current.id)}</small>`:''}
       </div>
@@ -137,6 +138,10 @@ function home(group){
     $('#curriculum').scrollIntoView({block:'start'});
   });
   $('#guide').onclick=guide;
+  $('#mobile').onclick=()=>showDialog('扫码打开课程',`<div class="scan">
+    <a href="mobile.png" target="_blank" rel="noopener"><img src="mobile.png" alt="信令实验室课程首页二维码" width="287" height="287"></a>
+    <a class="plain" href="https://jarynxu.github.io/learning/">https://jarynxu.github.io/learning/</a>
+    <p class="muted">扫码打开课程首页。想把当前进度也带到手机上，请先在「学习进度」中导出记录，再到手机上导入。</p></div>`);
   if(location.hash.startsWith('#home/')) $('#curriculum').scrollIntoView({block:'start'});
 }
 function lessonRow(l){
