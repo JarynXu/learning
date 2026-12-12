@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 318" fill="none">
+<title>小安向小博发起呼叫。邀请与应答经过代理，协商成功后两端直接发送语音。</title>
+<defs>
+ <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#b6dcff"/></linearGradient>
+ <linearGradient id="blue" x2=".2" y2="1"><stop stop-color="#429aff"/><stop offset="1" stop-color="#134eca"/></linearGradient>
+ <linearGradient id="green" x2="1" y2="1"><stop stop-color="#0ad4bb"/><stop offset="1" stop-color="#019b84"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-25%" width="170%" height="170%"><feDropShadow dx="1" dy="6" stdDeviation="6" flood-color="#2a70c8" flood-opacity=".15"/></filter>
+ <g id="tel">
+  <path d="M10 105V17Q10 1 26 1H124Q135 1 135 14L146 100Q146 113 135 113H19Q10 113 10 105" fill="#0951b4" stroke="#1552ac" stroke-width="3"/>
+  <path d="M17 96V12Q17 1 29 1H126Q136 1 136 12l13 85q2 11-11 11H30Q18 108 17 96" fill="url(#metal)" stroke="#1959b7" stroke-width="3"/>
+  <path d="M56 16h63l5 39H60z" fill="url(#blue)" stroke="#0957c8" stroke-width="2"/>
+  <path d="M85 23c-6 2-7 4-6 8q3 12 15 15c4 1 6-1 8-5l-7-5-4 3-7-7 3-3z" fill="white"/>
+  <path d="M95 26q6 1 7 7M95 21q11 2 12 12" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#2878c7" stroke="#1558ae" stroke-width=".9" transform="translate(62,64) skewX(8)">
+   <path d="M0 0h11v6H0zM17 0h11v6H17zM34 0h11v6H34zM51 0h11v6H51zM0 11h11v6H0zM17 11h11v6H17zM34 11h11v6H34zM51 11h11v6H51zM0 22h11v6H0zM17 22h11v6H17zM34 22h11v6H34z"/>
+   <path d="M51 22h11v6H51z" fill="#10c4a6"/>
+  </g>
+  <path d="M14-3h16q8 0 10 9l6 21q2 9-7 14l4 29q9-2 10 8l4 21q1 12-12 14H29q-10 0-14-9Q-2 56 1 14Q1-3 14-3Z" fill="url(#blue)" stroke="#154fa8" stroke-width="3.5"/>
+  <path d="M26 1H12Q6 2 6 15q0 40 15 87 2 7 10 7H43" stroke="#a6dbff" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <g id="server">
+  <rect width="90" height="25" rx="7" fill="url(#blue)" stroke="#0d4dad" stroke-width="2.5"/>
+  <path d="M13 12.5h43" stroke="#a6dbff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="74" cy="12.5" r="5" fill="#61efce" stroke="white" stroke-width="2"/>
+ </g>
+ <marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6z" fill="#2476ed"/></marker>
+ <marker id="b" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#009c88"/></marker>
+</defs>
+<g stroke="#90c6ff" stroke-width="1.2" opacity=".65">
+ <path d="M-39 65 32 87 107 23 202 105 331 41l131 58L567 23l73 108 56-39M-40 215l72-128 127 157 43-139 82 167 47-231 67 234 64-176 67 146 111-114M32 87l170 18 260-6 178 32M159 244l125 28 114 3 131-30"/>
+ <g fill="#55a5ff" stroke="white" stroke-width="2">
+ <circle cx="32" cy="87" r="5"/><circle cx="107" cy="23" r="4"/><circle cx="202" cy="105" r="4"/><circle cx="331" cy="41" r="5"/><circle cx="462" cy="99" r="5"/><circle cx="567" cy="23" r="5"/><circle cx="640" cy="131" r="6"/><circle cx="284" cy="272" r="6"/>
+ </g>
+</g>
+<g fill="#8cc8ff" opacity=".37"><ellipse cx="103" cy="254" rx="91" ry="14"/><ellipse cx="550" cy="254" rx="91" ry="14"/><ellipse cx="326" cy="220" rx="109" ry="12"/></g>
+<g stroke-width="2.8">
+ <path d="M100 149V70Q100 57 114 57H304Q316 57 316 70V95" stroke="#2476ed" marker-end="url(#a)"/>
+ <path d="M344 94V72Q344 57 361 57H539Q555 57 555 74V142" stroke="#2476ed" marker-end="url(#a)"/>
+ <path d="M126 163v-30q0-13 13-13h115" stroke="#009c88" marker-start="url(#b)"/>
+ <path d="M518 163v-30q0-13-13-13H411" stroke="#009c88" marker-end="url(#b)"/>
+ <path d="M137 250q34 43 99 43h188q64 0 88-43" stroke="#2476ed" stroke-dasharray="7 6" marker-end="url(#a)"/>
+</g>
+<g filter="url(#shadow)">
+ <g transform="translate(26 146) skewX(6)"><use xlink:href="#tel"/></g>
+ <g transform="translate(631 146) scale(-1 1) skewX(6)"><use xlink:href="#tel"/></g>
+ <path d="M260 213a45 45 0 0 1-2-90 70 70 0 0 1 133-1 46 46 0 0 1 2 91Z" fill="url(#metal)" stroke="#448fe9" stroke-width="3"/>
+ <use xlink:href="#server" x="281" y="107"/><use xlink:href="#server" x="281" y="138"/>
+ <g fill="white" stroke-width="1.5"><rect x="129" y="35" width="149" height="44" rx="12" stroke="#77aef7"/><rect x="389" y="35" width="138" height="44" rx="12" stroke="#77aef7"/><rect x="433" y="100" width="124" height="39" rx="11" stroke="#28b299"/><rect x="98" y="100" width="124" height="39" rx="11" stroke="#28b299"/><rect x="227" y="265" width="201" height="42" rx="14" stroke="#8cbeff"/></g>
+</g>
+<g font-family="Microsoft YaHei,Arial,sans-serif" text-anchor="middle" font-weight="700" font-size="18">
+ <text x="325" y="192" fill="#13458d">SIP 代理</text>
+ <g fill="#1562da" font-family="Consolas,monospace"><text x="204" y="63">INVITE →</text><text x="459" y="63">INVITE →</text></g>
+ <g fill="#007e68" font-family="Consolas,monospace"><text x="161" y="126">← 200 OK</text><text x="495" y="126">← 200 OK</text></g>
+ <text x="327" y="292" fill="#145bbc" font-size="17">RTP · 双向语音</text>
+</g>
+</svg>

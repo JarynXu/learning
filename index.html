@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#215be0">
+  <meta name="description" content="给 HTTP 开发者的中文互动课程，24 节视频、4 个实验，从 SIP 的第一通电话学到分布式集群和 MCX Release 19。">
+  <meta name="author" content="JarynXu">
+  <title>信令实验室 · 从 HTTP 到 SIP 与 MCX</title>
+  <link rel="icon" type="image/svg+xml" href="signal.svg">
+  <link rel="stylesheet" href="classroom.css">
+  <link rel="stylesheet" href="lab-sip.css">
+  <link rel="stylesheet" href="lab-dist.css">
+  <link rel="stylesheet" href="lab-mcx.css">
+  <link rel="stylesheet" href="lab-data.css">
+</head>
+<body>
+  <a href="#main" class="skip" id="jump">跳到主要内容</a>
+  <header class="top">
+    <div class="wrap mast">
+      <a class="brand" href="#home"><img src="signal.svg" width="38" height="38" alt="">信令实验室</a>
+      <nav aria-label="主导航" id="nav"></nav>
+      <a href="#progress" class="progressLink" id="total"></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="wrap">
+    <noscript>这个离线课程需要浏览器允许 JavaScript，视频文件也可以从 media 文件夹直接打开。</noscript>
+  </main>
+  <footer class="wrap footer"><span>© 2026 JarynXu · <a href="https://github.com/JarynXu/learning" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/JarynXu/learning/blob/main/LICENSE" target="_blank" rel="noopener">代码 MIT</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">课件与视频 CC BY 4.0</a></span><span id="saved">学习记录保存在此浏览器</span></footer>
+  <dialog id="pop" aria-labelledby="popTitle"></dialog>
+  <div class="notice" role="status" id="notice" hidden></div>
+  <script>window.courses = {}; window.labs = {};</script>
+  <script src="lessons/sip.js"></script>
+  <script src="lessons/dist.js"></script>
+  <script src="lessons/mcx.js"></script>
+  <script src="lessons/flow.js"></script>
+  <script src="lessons/reference.js"></script>
+  <script src="lessons/videos.js"></script>
+  <script src="lab-sip.js"></script>
+  <script src="lab-dist.js"></script>
+  <script src="lab-mcx.js"></script>
+  <script src="lab-data.js"></script>
+  <script src="classroom.js"></script>
+</body>
+</html>

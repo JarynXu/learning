@@ -1,0 +1,245 @@
+.lab-sip {
+  --sp-ink: #162945;
+  --sp-blue: #265de8;
+  --sp-line: #dce5ef;
+  --sp-dim: #536984;
+  --sp-soft: #f4f7fb;
+  --sp-yes: #087f68;
+  container-type: inline-size;
+  color: var(--sp-ink);
+  font-size: 14px;
+  line-height: 1.65;
+  scroll-margin-top: 88px;
+  min-width: 0;
+}
+.lab-sip :is(button, textarea) { font: inherit; color: inherit; }
+.lab-sip :is(button, summary) { cursor: pointer; }
+.lab-sip button {
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.lab-sip :is(button, a, pre, summary):focus-visible {
+  outline: 3px solid #5894f4;
+  outline-offset: 2px;
+}
+.lab-sip :is(h3, p, pre) { margin: 0; }
+.lab-sip .sp-steps {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  background: var(--sp-soft);
+  padding: 5px;
+  border: 1px solid var(--sp-line);
+  border-radius: 14px;
+}
+.lab-sip .sp-steps button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  font-size: 13px;
+  color: var(--sp-dim);
+  white-space: nowrap;
+}
+.lab-sip .sp-steps button::before {
+  content: attr(data-order);
+  font: 600 12px/21px system-ui, sans-serif;
+  width: 21px;
+  border-radius: 50%;
+  color: #41648a;
+  background: #e2eaf4;
+}
+.lab-sip .sp-steps button[data-order="✓"]::before { color: var(--sp-yes); background: #d6f3ea; }
+.lab-sip .sp-steps button:hover { background: #e9f0fb; }
+.lab-sip .sp-steps button[aria-current] { color: white; background: var(--sp-blue); }
+.lab-sip .sp-steps button[aria-current]::before { background: white; color: var(--sp-blue); }
+.lab-sip .sp-task { margin: 19px 0 14px; }
+.lab-sip :is(.sp-title, .sp-head, .sp-peers, .sp-meta, .sp-actions) {
+  display: flex;
+  align-items: center;
+  gap: 5px 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.lab-sip .sp-title h3 { font-size: 18px; font-weight: 700; line-height: 1.5; }
+.lab-sip .sp-title a { font-size: 12px; color: var(--sp-blue); text-underline-offset: 3px; }
+.lab-sip .sp-task p { color: #38506c; margin-top: 5px; }
+.lab-sip .sp-board {
+  display: grid;
+  grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+  gap: 16px;
+  align-items: start;
+}
+.lab-sip :is(.sp-side, .sp-editor, details) {
+  border: 1px solid var(--sp-line);
+  border-radius: 14px;
+  background: white;
+  overflow: hidden;
+}
+.lab-sip .sp-work { min-width: 0; }
+.lab-sip .sp-head {
+  background: var(--sp-soft);
+  min-height: 44px;
+  border-bottom: 1px solid var(--sp-line);
+  padding: 6px 14px;
+}
+.lab-sip .sp-head :is(span, button) { color: var(--sp-dim); font-size: 12px; }
+.lab-sip .sp-head button { min-height: 31px; padding: 2px 6px; }
+.lab-sip .sp-head button:hover { background: #e4edfa; color: var(--sp-blue); }
+.lab-sip .sp-trace { padding: 14px 14px 12px; }
+.lab-sip .sp-peers b {
+  color: var(--sp-ink);
+  font-size: 13px;
+  text-align: center;
+  background: #edf3fc;
+  border-radius: 7px;
+  width: 46px;
+  line-height: 29px;
+}
+.lab-sip .sp-peers span { color: var(--sp-dim); font-size: 12px; }
+.lab-sip .sp-arrows {
+  border-inline: 1px dashed #bccbe0;
+  margin: 0 22px;
+  display: grid;
+  gap: 1px;
+}
+.lab-sip .sp-arrows button {
+  position: relative;
+  color: var(--sp-dim);
+  font: 500 12px/1.3 Consolas, monospace;
+  letter-spacing: .01em;
+  padding: 4px 0 10px;
+  height: 35px;
+  border-radius: 4px;
+}
+.lab-sip .sp-arrows button::before, .lab-sip .sp-arrows button::after {
+  content: "";
+  position: absolute;
+  bottom: 6px;
+}
+.lab-sip .sp-arrows button::before { left: 0; right: 0; height: 1px; background: currentColor; }
+.lab-sip .sp-arrows button::after {
+  width: 6px;
+  height: 6px;
+  bottom: 3px;
+  border-top: 1px solid;
+  border-right: 1px solid;
+  transform: rotate(45deg);
+  right: 1px;
+}
+.lab-sip .sp-arrows button.sp-back::after { transform: rotate(-135deg); left: 1px; right: auto; }
+.lab-sip .sp-arrows button:hover { background: var(--sp-soft); color: var(--sp-blue); }
+.lab-sip .sp-arrows button[aria-pressed="true"] { background: #e7f8f2; color: #086b58; font-weight: 700; }
+.lab-sip .sp-arrows button.sp-active { color: #204ec4; font-weight: 700; background: #eaf1ff; }
+.lab-sip .sp-arrows button.sp-active::before { height: 2px; }
+.lab-sip .sp-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+  color: #126b5a;
+  background: #edfaf5;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 14px;
+}
+.lab-sip .sp-caption button { font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.lab-sip .sp-fields { display: flex; flex-wrap: wrap; gap: 7px; padding: 14px; }
+.lab-sip .sp-fields button {
+  color: #214477;
+  background: var(--sp-soft);
+  border: 1px solid var(--sp-line);
+  padding: 5px 8px;
+  font-size: 12px;
+}
+.lab-sip .sp-fields button:hover { color: var(--sp-blue); border-color: currentColor; }
+.lab-sip .sp-reference [hidden] { display: none; }
+.lab-sip :is(pre, textarea) {
+  display: block;
+  color: var(--sp-ink);
+  font: 13px/1.65 Consolas, 'SFMono-Regular', monospace;
+  background: white;
+  padding: 13px;
+  width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border: none;
+  tab-size: 2;
+  text-align: left;
+}
+.lab-sip pre { max-height: 330px; overflow: auto; word-break: break-all; }
+.lab-sip .sp-side pre { font-size: 12px; line-height: 1.55; }
+.lab-sip textarea {
+  min-height: 250px;
+  max-height: 55vh;
+  resize: vertical;
+  margin: 0;
+  border-radius: 0;
+  overflow: auto;
+}
+.lab-sip textarea:focus { outline: 2px solid var(--sp-blue); outline-offset: -2px; }
+.lab-sip .sp-meta {
+  padding: 7px 14px;
+  border-top: 1px solid var(--sp-line);
+  color: var(--sp-dim);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.lab-sip .sp-guide {
+  margin-top: 10px;
+  padding: 10px 13px;
+  color: #335077;
+  background: #edf4ff;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.lab-sip .sp-guide b { color: #204fc9; margin-right: 8px; }
+.lab-sip .sp-actions { margin: 14px 0 0; justify-content: flex-start; gap: 9px; }
+.lab-sip .sp-actions button, .lab-sip .sp-ok button { min-height: 42px; padding: 7px 16px; }
+.lab-sip .sp-run { color: white; background: var(--sp-blue); }
+.lab-sip .sp-run:hover { background: #1647c2; }
+.lab-sip .sp-hint { background: white; border: 1px solid var(--sp-line); }
+.lab-sip .sp-hint:hover { background: var(--sp-soft); }
+.lab-sip .sp-tip, .lab-sip .sp-result:not(:empty) {
+  margin-top: 10px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.lab-sip .sp-tip { color: #335077; background: var(--sp-soft); }
+.lab-sip .sp-result button { display: block; margin-top: 7px; text-align: left; }
+.lab-sip .sp-errors { background: #fff6ec; color: #893c0e; }
+.lab-sip .sp-errors button { padding: 4px 0; font-weight: 500; }
+.lab-sip .sp-errors button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.lab-sip .sp-ok { color: #095847; background: #e7f8f2; }
+.lab-sip .sp-ok button { color: white; background: #08735c; }
+.lab-sip .sp-ok button:hover { background: #095847; }
+.lab-sip details { margin-top: 14px; }
+.lab-sip summary { font-size: 13px; color: var(--sp-dim); font-weight: 600; padding: 10px 14px; }
+.lab-sip details[open] summary { background: var(--sp-soft); }
+.lab-sip .sp-scope { color: var(--sp-dim); margin-top: 16px; font-size: 12px; }
+@container (max-width: 730px) {
+  .lab-sip .sp-board { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .lab-sip .sp-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; }
+  .lab-sip .sp-side { display: grid; grid-template-columns: minmax(0, 43fr) minmax(0, 57fr); }
+  .lab-sip .sp-side .sp-head { grid-column: 1 / -1; }
+  .lab-sip .sp-reference { border-left: 1px solid var(--sp-line); }
+  .lab-sip .sp-side pre { height: 245px; }
+  .lab-sip .sp-fields { max-height: 245px; overflow: auto; }
+}
+@container (max-width: 480px) {
+  .lab-sip .sp-side { display: block; }
+  .lab-sip .sp-reference { border-left: none; }
+  .lab-sip .sp-side pre { height: auto; max-height: 160px; }
+  .lab-sip .sp-trace { padding-block: 9px; }
+  .lab-sip .sp-arrows button { height: 30px; padding-top: 2px; }
+  .lab-sip .sp-steps button { font-size: 12px; gap: 4px; }
+  .lab-sip .sp-steps button::before { line-height: 18px; width: 18px; font-size: 11px; }
+  .lab-sip .sp-title h3 { font-size: 17px; }
+  .lab-sip textarea { font-size: 12px; }
+}
